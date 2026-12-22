@@ -34,7 +34,9 @@ tests:
       imports:
         - rdkit_to_params
       pip_check: true
-      python_version: ${{ python_min }}
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
 
 about:
   summary: Create or modify Rosetta params files (topology files) from scratch, RDKit mols or another params file.
